@@ -1,0 +1,152 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(107, 15, 15);
+    color: black;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+     opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+body.fade-in {
+  opacity: 1;
+}
+body.fade-out {
+  opacity: 0;
+} 
+
+header {
+    padding: 2px;
+    text-align: center;
+    position: relative;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+section {
+    max-width: 600px;
+    margin: auto;
+    font-size: 15px;
+    text-align: center;
+}
+
+h2 {
+    color: white;
+    font-size: 50px;
+    font-family: DejaVu Sans Mono, monospace
+}
+
+.recipe {
+    background-color: #ffffff;
+    padding: 1px;
+    border-radius: 8px;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+body {
+    background-image: url('fundositeinicio.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.recipe:hover {
+    transform: scale(1.05);
+}
+
+ul,
+ol {
+    list-style-position: inside;
+    padding: 0;
+    margin: auto;
+    display: inline-block;
+    text-align: left;
+}
+img{
+    border-radius: 8px;
+}
+p{
+    font-size: 20px;
+}
+h3{
+   color: rgb(0, 0, 0);
+    font-size: 30px; 
+}
+h4{
+    color: black;
+    font-size: 30px;
+}
+h5{
+    color: black;
+    font-size: 30px;
+}
+.brenofeio {
+    background-color: rgb(107, 15, 15);
+    width: 100%;
+    padding: 1px;
+    text-align: center;
+}
+
+
+
+header {
+  background: rgb(107, 15, 15);
+  color: white;
+  padding: 20px 0px;
+  text-align: center;
+  font-family: 'Pacifico', cursive; 
+  font-size: 20px;
+}
+
+header h1 {
+  margin-bottom: 10px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 0.4px 0;
+  margin-top: 40px;
+  font-size: 1px;
+}
+
+@media (max-width: 600px) {
+  body {
+    font-size: 16px;
+    background-color: #f0f0f0;
+  }
+  .menu {
+    flex-direction: column; 
+  }
+}
+
+
+@media (min-width: 601px) and (max-width: 1024px) {
+  body {
+    font-size: 18px;
+  }
+}

@@ -1,0 +1,171 @@
+body{
+    background-image: url('fundositeinicio.webp'); 
+    overflow-x: hidden; 
+}
+     
+
+h1 {
+    background-color: rgb(107, 15, 15); 
+    color: white;              
+    padding: 5px;            
+    border-radius: 8px;         
+    max-width: 600px;           
+    width: 80%;                 
+    margin: 20px auto;          
+    text-align: center;         
+    font-size: 50px;
+}
+
+h2,
+h3,
+h4,
+h5{
+    font-size: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.criador{
+    background-color: rgb(255, 255, 255); 
+    color: black;              
+    padding: 5px;            
+    border-radius: 8px;         
+    max-width: 500px;           
+    width: 80%;                 
+    margin-left: 30px;         
+    text-align: center;         
+    font-size: 20px;
+    margin-top: 50px;
+}
+
+.colaboradores{
+     background-color: white; 
+    color: black;              
+    padding: 5px;            
+    border-radius: 8px;         
+    max-width: 500px;           
+    width: 80%;                 
+    margin-left: 1150px;
+    text-align: center;         
+    font-size: 20px;
+    margin-top: -250px;
+}
+
+.fontes{
+    background-color: rgb(255, 255, 255); 
+    color: black;              
+    padding: 5px;            
+    border-radius: 8px;         
+    max-width: 500px;           
+    width: 80%;                 
+    margin-left: 30px;         
+    text-align: center;         
+    font-size: 20px;
+    margin-top: 50px;
+}
+
+.Contatos{
+    background-color: rgb(255, 255, 255); 
+    color: black;              
+    padding: 10px;            
+    border-radius: 8px;
+    max-width: 500px;
+    margin-left: 600px;
+    text-align: center;
+    margin-top: 50px;
+
+}
+
+.videos{
+    background-color: white; 
+    color: black;              
+    padding: 5px;            
+    border-radius: 8px;         
+    max-width: 500px;           
+    width: 80%;                 
+    margin-left: 1150px;
+    text-align: center;         
+    font-size: 20px;
+    margin-top: -210px;
+}
+.esteregg{
+    margin-bottom: 10px;
+}
+
+.naop {
+    background-color: rgb(107, 15, 15);
+    float: right;
+    position: absolute;
+    
+}
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 5px 0;
+  margin-top: 40px;
+  margin-left: -40px;
+  margin-right: -40px;
+  margin-bottom: -40px;
+}
+
+header {
+  background: rgb(107, 15, 15);
+  color: white;
+  padding: 0.1px 0;
+  text-align: center;
+  font-family: 'Pacifico', cursive; 
+  font-size: 20px;
+  margin-top: -30px;
+  margin-left: -9px;
+  margin-right: -9px;
+}
+
+header h1 {
+  margin-bottom: 10px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+article h5, h3, h2, h4 {
+  color: #333;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.img{
+  width: 50%;
+  margin-left: 400px;
+  margin-top: 100px;
+}
+
+@media (max-width: 600px) {
+  body {
+    font-size: 16px;
+    background-color: #f0f0f0;
+  }
+  .menu {
+    flex-direction: column; 
+  }
+}
+
+
+@media (min-width: 601px) and (max-width: 1024px) {
+  body {
+    font-size: 18px;
+  }
+}
